@@ -12,16 +12,12 @@ console.log("\n--- Code 1 ---");
 }
 
 console.log("\n--- Code 2 ---");
-try {
-  function calculer() {
-    const total = 3500;
-    return total;
-  }
-  calculer();
-  console.log(total);
-} catch (e) {
-  console.log("Erreur :", e.message);
+function calculer() {
+  const total = 3500;
+  return total;
 }
+calculer();
+console.log(total);
 
 console.log("\n--- Code 3 ---");
 {
@@ -37,15 +33,11 @@ console.log("\n--- Code 3 ---");
 }
 
 console.log("\n--- Code 4 ---");
-try {
-  const total = 4000;
-  if (total > 3000) {
-    const message = "Livraison offerte";
-  }
-  console.log(message);
-} catch (e) {
-  console.log("Erreur :", e.message);
+const total = 4000;
+if (total > 3000) {
+  const message = "Livraison offerte";
 }
+console.log(message);
 
 console.log("\n--- Code 5 ---");
 {
@@ -59,12 +51,8 @@ console.log("\n--- Code 5 ---");
 }
 
 console.log("\n--- Code 6 ---");
-try {
-  console.log(quantite);
-  let quantite = 2;
-} catch (e) {
-  console.log("Erreur :", e.message);
-}
+console.log(quantite);
+let quantite = 2;
 
 console.log("\n--- Code 7 ---");
 {
