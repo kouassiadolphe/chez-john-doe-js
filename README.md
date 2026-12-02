@@ -23,7 +23,7 @@ chez-john-doe-js/
 
 ## Lancer un exercice
 
-```bash
+
 node seance-1/rappels.js
 ```
 
