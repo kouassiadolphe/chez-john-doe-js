@@ -12,6 +12,7 @@ function code1() {
   setTimeout(() => log("B"), 0);
   Promise.resolve().then(() => log("C"));
   log("D");
+
 }
 
 // ---------- Code 2 ----------
